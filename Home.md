@@ -157,3 +157,19 @@
 
 <%- include('./partials/foot') %>
 ````
+
+## Analyseren
+
+### Analyseren
+
+### Vragen
+
+## Ontwerpen
+
+
+## Bouwen 
+
+## Integreren
+
+
+## Testen 
