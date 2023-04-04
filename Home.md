@@ -1,6 +1,5 @@
 
-<img width="762" alt="image" src="https://user-images.githubusercontent.com/112857190/226842232-1c6ae139-8ff3-44f3-8184-08035167298e.png">
-<img width="1440" alt="image" src="https://user-images.githubusercontent.com/112857190/226581353-102f21cf-5442-4e16-b18f-62b208bc776b.png">
+
 
 ````
 <%- include('./partials/head') %>
@@ -160,16 +159,36 @@
 
 ## Analyseren
 
-### Analyseren
-
-### Vragen
 
 ## Ontwerpen
 
+Ik wilde graag gebruik maken van grid in dit project. Er zijn ontzettend veel gegevens die ingeladen moeten worden in de pagina. Hierdoor ben ik gaan schetsen. 
+
+<img width="762" alt="image" src="https://user-images.githubusercontent.com/112857190/226842232-1c6ae139-8ff3-44f3-8184-08035167298e.png">
+<img width="1440" alt="image" src="https://user-images.githubusercontent.com/112857190/226581353-102f21cf-5442-4e16-b18f-62b208bc776b.png">
+
+In deze schetsen heb ik globaal alle gegevens weergegeven zodat ik tijdens het bouwen een goed idee had waar ik alles kon plaatsen. 
+
+Mijn inspiratie voor dit project komt vanuit de stijl die mij de afgelopen weken heeft geinspireerd. Omdat er zo veel gegevens weergegeven moesten worden wilde ik graag een industriele stijl gebruiken omdat dat niet afleid van de gegevens die weergegeven worden. Door typografisch onderscheid te maken tussen de verschillende elementen heb ik rust proberen te creëren.
+
+<img width="501" alt="image" src="https://user-images.githubusercontent.com/112857190/229836956-2c840c3d-b529-4710-8b31-4dd6ce752683.png">
+<img width="486" alt="image" src="https://user-images.githubusercontent.com/112857190/229837136-3494fe96-a3a8-4c85-8b05-4e59e5ff5471.png">
+
 
 ## Bouwen 
+Tijdens het bouwen heb ik gebruik gemaakt van Node, Express, Ejs, Server side JS, CSS en client side Javascript. Ik ben begonnen met het opzetten van het document door alle onderdelen te installeren binnen mijn omgeving. 
+
 
 ## Integreren
 
 
+
 ## Testen 
+
+Vandaag heb ik met het groepje van UltiTV gezeten om mijn website te testen op verschillende browsers en devices. Hier heb ik veel aan gehad. Mijn website was nog niet volledig responsive op de meeste devices. Hiervoor heb ik issues aangevraagd bij mijn UltiTV collega's. Door deze tests uit te voeren heb ik de volgende ondervondingen gedaan.
+
+Mijn website was niet responsive op alle devices.
+De inputvelden in mijn website zijn op alle devices net anders, dit is lastig in mijn ontwerp aangezien dit grote impact heeft op de uitstraling van mijn website.
+Darkmode werkt helaas niet op het moment dat client side JS uit staat.
+Ik moet waarschijnlijk gebruik gaan maken van een overflow scroll terwijl ik dit in eerste instantie niet heb bedacht.
+Door de punten hierboven heb ik weer veel werk gekregen om mijn website goed te maken voor alle devices. Wel ben ik blij met de testresultaten omdat dit mij heeft laten inzien wat er nog moet gebeuren en wat ik de volgende keer anders aan ga pakken.
