@@ -10,6 +10,10 @@ De analysefase heb ik ook gebruikt om de richting van mijn project te bepalen. I
 <img width="1431" alt="image" src="https://user-images.githubusercontent.com/112857190/226204869-f40517d9-76b2-4e37-b50b-35b4f29c89c9.png">
 <img width="1312" alt="image" src="https://user-images.githubusercontent.com/112857190/226204919-a74bd95e-3189-4b82-bed1-73483c746189.png">
 
+<img width="997" alt="image" src="https://user-images.githubusercontent.com/112857190/230071625-cc0ec8cd-f067-4686-a742-fb98b6ebee3a.png">
+<img width="725" alt="image" src="https://user-images.githubusercontent.com/112857190/230072558-7e417406-812d-461c-8943-0e6f1ac4cdfb.png">
+
+In de sitemap en control flow hierboven staat mijn website in de grote lijnen. Door dit te doen is mij veel duidelijk geworden over hoe mijn website nou echt in elkaar zit. 
 
 ## Ontwerpen
 
