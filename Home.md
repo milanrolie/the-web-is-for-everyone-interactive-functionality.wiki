@@ -1,163 +1,14 @@
-
-
-
-````
-<%- include('./partials/head') %>
-
-<main>
-  <div class="commentary-tool-wrapper">
-    <h1>UltiTV Commen- tary tool</h1>
-  </div>
-
-  <div class="random-facts-wrapper">placeholder fact</div>
-
-  <div class="score-wrapper">
-    <div class="team1 teams">
-      <h2><%= data1.team1Name %></h2>
-    </div>
-    <div class="score">
-      <span><%= data2.team1Score %></span>-<span><%= data2.team2Score %></span>
-    </div>
-    <div class="team2 teams">
-      <h2><%= data1.team2Name %></h2>
-    </div>
-  </div>
-
-  <div class="game-stats-wrapper">
-    <table cellspacing="10" cellpadding="0">
-      <thead>
-        <tr>
-          <td>pass</td>
-          <td>turn</td>
-          <td>O/D</td>
-          <td>Score</td>
-          <td>O/D</td>
-          <td>turn</td>
-          <td>pass</td>
-        </tr>
-      </thead>
-
-      <tbody>
-        <% data2.scoredPoints.forEach(point => { %> <% if (point.scored ===
-        point.team1Name) { %> <% if (point.team1OorD === "O") { %>
-        <tr class="score-info">
-          <td><%= point.team1Passes %></td>
-          <td><%= point.team1Turnovers %></td>
-          <td><%= point.team1OorD %></td>
-          <td><%= point.team1Score %> - <%= point.team2Score %></td>
-          <td><%= point.team2OorD %></td>
-          <td><%= point.team2Turnovers %></td>
-          <td><%= point.team2Passes %></td>
-        </tr>
-        <% } else {%>
-        <tr class="score-info-team-1 green">
-          <td><%= point.team1Passes %></td>
-          <td><%= point.team1Turnovers %></td>
-          <td><%= point.team1OorD %></td>
-          <td><%= point.team1Score %> - <%= point.team2Score %></td>
-          <td><%= point.team2OorD %></td>
-          <td><%= point.team2Turnovers %></td>
-          <td><%= point.team2Passes %></td>
-        </tr>
-        <% } %> <% } else { %> <% if (point.team1OorD === "D") { %>
-        <tr class="score-info-team-1 dark-red">
-          <td><%= point.team1Passes %></td>
-          <td><%= point.team1Turnovers %></td>
-          <td><%= point.team1OorD %></td>
-          <td><%= point.team1Score %> - <%= point.team2Score %></td>
-          <td><%= point.team2OorD %></td>
-          <td><%= point.team2Turnovers %></td>
-          <td><%= point.team2Passes %></td>
-        </tr>
-        <% } else {%>
-        <tr class="score-info-team-1 red">
-          <td><%= point.team1Passes %></td>
-          <td><%= point.team1Turnovers %></td>
-          <td><%= point.team1OorD %></td>
-          <td><%= point.team1Score %> - <%= point.team2Score %></td>
-          <td><%= point.team2OorD %></td>
-          <td><%= point.team2Turnovers %></td>
-          <td><%= point.team2Passes %></td>
-        </tr>
-        <tr class="score-info-team-1 red">
-          <td><%= point.team1Passes %></td>
-          <td><%= point.team1Turnovers %></td>
-          <td><%= point.team1OorD %></td>
-          <td><%= point.team1Score %> - <%= point.team2Score %></td>
-          <td><%= point.team2OorD %></td>
-          <td><%= point.team2Turnovers %></td>
-          <td><%= point.team2Passes %></td>
-        </tr>
-        <tr class="score-info-team-1 red">
-          <td><%= point.team1Passes %></td>
-          <td><%= point.team1Turnovers %></td>
-          <td><%= point.team1OorD %></td>
-          <td><%= point.team1Score %> - <%= point.team2Score %></td>
-          <td><%= point.team2OorD %></td>
-          <td><%= point.team2Turnovers %></td>
-          <td><%= point.team2Passes %></td>
-        </tr>
-        <tr class="score-info-team-1 red">
-          <td><%= point.team1Passes %></td>
-          <td><%= point.team1Turnovers %></td>
-          <td><%= point.team1OorD %></td>
-          <td><%= point.team1Score %> - <%= point.team2Score %></td>
-          <td><%= point.team2OorD %></td>
-          <td><%= point.team2Turnovers %></td>
-          <td><%= point.team2Passes %></td>
-        </tr>
-        <% } %> <% } %> <% }) %>
-      </tbody>
-    </table>
-  </div>
-
-  <div class="team1-players-wrapper">
-      <% data1.team1Players.forEach(player => { %> <%# Player card %>
-      <article id="<%= player.playerId %>" class="player-line">
-        <div class="player-info">
-          <h4>
-            <span class="jersey-number"><%= player.jerseyNumber %></span> <%=
-            player.name %>
-          </h4>
-          <div class="dots">
-            <div class="dot green-dot"></div>
-            <div class="dot blue-dot"></div>
-            <div class="dot red-dot"></div>
-            <div class="dot yellow-dot"></div>
-          </div>
-        </div>
-      </article>
-      <% }) %>
-  </div>
-
-  <div class="team2-player-wrapper">
-    <% data1.team2Players.forEach(player => { %> <%# Player card %>
-      <article id="<%= player.playerId %>" class="player-line">
-        <div class="player-info">
-          <h4>
-            <span class="jersey-number"><%= player.jerseyNumber %></span> <%=
-            player.name %>
-          </h4>
-          <div class="dots">
-            <div class="dot green-dot"></div>
-            <div class="dot blue-dot"></div>
-            <div class="dot red-dot"></div>
-            <div class="dot yellow-dot"></div>
-          </div>
-        </div>
-      </article>
-      <% }) %>
-    </div>
-
-  <div class="sidebar-right-wrapper">
-    <h5>sidebar content</h5>
-    </div>
-</main>
-
-<%- include('./partials/foot') %>
-````
-
 ## Analyseren
+
+In de analysefase heb ik onderzocht hoe ik dit project het beste aan kon gaan pakken. Ik heb de instructions gelezen en gelijk even gekeken wat de DOD's zijn. Hierdoor had ik al snel door wat er in deze sprint gedaan moest worden. Ik heb mijn planning al snel in het project om moeten gooien omdat de API die wij gebruikte nog niet volledig functioneel was. 
+
+Ik wilde dit project mijzelf uitdagen maar ook een goed project opleveren voor de opdrachtgever. Tijdens het analyseren heb ik een combinatie kunnen vinden tussen het grafisch uitdagen van mijzelf maar ook een passende oplossing voor de opdrachtgever op te leveren.
+
+De analysefase heb ik ook gebruikt om de richting van mijn project te bepalen. Ik heb onderzoek gedaan naar verschillende dashboards die ik heb gevonden op het internet.
+
+<img width="1334" alt="image" src="https://user-images.githubusercontent.com/112857190/226204814-d432ec94-9a21-4ba0-8395-c93d2f63c411.png">
+<img width="1431" alt="image" src="https://user-images.githubusercontent.com/112857190/226204869-f40517d9-76b2-4e37-b50b-35b4f29c89c9.png">
+<img width="1312" alt="image" src="https://user-images.githubusercontent.com/112857190/226204919-a74bd95e-3189-4b82-bed1-73483c746189.png">
 
 
 ## Ontwerpen
@@ -176,11 +27,73 @@ Mijn inspiratie voor dit project komt vanuit de stijl die mij de afgelopen weken
 
 
 ## Bouwen 
-Tijdens het bouwen heb ik gebruik gemaakt van Node, Express, Ejs, Server side JS, CSS en client side Javascript. Ik ben begonnen met het opzetten van het document door alle onderdelen te installeren binnen mijn omgeving. 
+Tijdens het bouwen heb ik gebruik gemaakt van Node, Express, Ejs, Server side JS, CSS en client side Javascript. Ik ben begonnen met het opzetten van het document door alle onderdelen te installeren binnen mijn omgeving. Verder heb ik gebruik gemaakt van een redelijk complex grid om alle gegevens duidelijk in de pagina te verwerken. 
 
+```CSS
+main {
+    position: relative;
+    height: 100%;
+    width: 100%;
+    background-color: var(--main-offwhite);
+    display: grid;
+    grid-template-columns: repeat(12, 1fr);
+    grid-template-rows: repeat(12, 1fr);
+    grid-column-gap: 0px;
+    grid-row-gap: 0px;
+    transition: .5s;
+    box-shadow: rgba(17, 17, 26, 0.05) 0px 4px 16px, rgba(17, 17, 26, 0.05) 0px 8px 32px;
+}
+```
+
+In dit grid heb ik in ieder blok gebruik gemaakt van flexbox om de gegevens goed te lijnen met de pagina. 
+
+Ik heb alle data in de pagina uit een statische JSON gehaald die is aangeleverd door UltiTV. Omdat de data uit meerdere bestanden moest komen heb ik in mijn code de urls van de API's gecombineerd met deze code: 
+
+```javascript
+const url = ["https://raw.githubusercontent.com/fdnd-agency/ultitv/main/ultitv-api"];
+const postUrl = "https://api.ultitv.fdnd.nl/api/v1/players";
+const apiUrl = "https://api.ultitv.fdnd.nl/api/v1/questions";
+
+const urls = [
+  url + "/game/943.json",
+  url + "/game/943/statistics.json",
+  url + "/facts/Player/8607.json",
+  postUrl,
+  apiUrl
+];
+```
+
+Verder heb ik een formulier gecodeerd waarin er spelers toegevoegd kunnen worden aan de API. Deze heb ik opgebouwd zonder CSS zodat ik gebruik maak van progressive enhancement. Hierdoor functioneert de website ook prima op het moment dat de CSS niet zou werken. 
+
+Het formulier kan posten door deze code: 
+
+```javascript
+app.post("/", (request, response) => {
+  
+  request.body.answers = [
+    {
+      content: request.body.content,
+      questionId: request.body.question
+    }
+  ];
+  console.log(request.body)
+  
+  postJson(postUrl, request.body).then((data) => {
+    let newPlayer = { ...request.body };
+    if (data.success) {
+      response.redirect("/?memberPosted=true");
+    } else {
+      const errormessage = `${data.message}: De lul.`;
+      const newplayer = { error: errormessage, values: newPlayer };
+      console.log(errormessage);
+      response.redirect("/");
+    }
+  });
+});
+```
 
 ## Integreren
-
+Mijn website is gemaakt in Node.JS, hierdoor kan GitHub Pages de website niet gebruikt worden. Door middel van Cyclic wordt "npm start" uitgevoerd in de serveromgeving, waardoor je de website kunt bekijken. Dit was voor dit project nog een uitdaging omdat mijn gratis licentie niet voldoende was om meer dan drie projecten te uploaden. Hierdoor heb ik helaas mijn vorige project moeten verwijderen
 
 
 ## Testen 
