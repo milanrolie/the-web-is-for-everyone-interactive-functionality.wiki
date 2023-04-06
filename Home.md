@@ -21,6 +21,7 @@ Ik wilde graag gebruik maken van grid in dit project. Er zijn ontzettend veel ge
 
 <img width="762" alt="image" src="https://user-images.githubusercontent.com/112857190/226842232-1c6ae139-8ff3-44f3-8184-08035167298e.png">
 <img width="1440" alt="image" src="https://user-images.githubusercontent.com/112857190/226581353-102f21cf-5442-4e16-b18f-62b208bc776b.png">
+<img width="450" alt="image" src="https://user-images.githubusercontent.com/112857190/230360952-d293245e-288a-4ad3-adb2-93e397e9ab68.png">
 
 In deze schetsen heb ik globaal alle gegevens weergegeven zodat ik tijdens het bouwen een goed idee had waar ik alles kon plaatsen. 
 
